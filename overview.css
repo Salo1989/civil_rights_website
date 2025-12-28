@@ -1,0 +1,9 @@
+body {
+  background-color: #f8f9fa;
+}
+#overview-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,16 @@
+:root{ --accent:#0b63a3; --muted:#f3f6f9; --text:#111 }
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;margin:0;color:var(--text);background:linear-gradient(180deg,#fff,#fbfdff)}
+.site-header{padding:20px;background:var(--accent);color:white;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-header h1{margin:0;font-size:1.25rem}
+nav button{background:transparent;border:1px solid rgba(255,255,255,0.25);color:white;padding:8px 10px;border-radius:8px;cursor:pointer}
+nav button:hover{background:rgba(255,255,255,0.06)}
+.content{padding:24px;max-width:900px;margin:28px auto;background:white;border-radius:12px;box-shadow:0 6px 18px rgba(12,30,50,0.06)}
+.section-title{font-size:1.1rem;margin-bottom:6px;color:var(--accent)}
+.card{padding:12px;border:1px solid #eef3f7;border-radius:8px;margin-bottom:12px}
+.key-fact{font-weight:600}
+footer.site-footer{padding:12px;text-align:center;color:#445;opacity:0.85}
+
+
+/* responsive */
+@media(max-width:640px){.site-header{flex-direction:column;align-items:flex-start}nav{display:flex;gap:8px;overflow:auto;padding-top:8px}}
